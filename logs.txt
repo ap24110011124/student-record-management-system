@@ -1,0 +1,8 @@
+admin performed system setup
+staff1 performed added a student
+staff1 performed updated student
+admin performed deleted a student
+101 performed viewed marks
+102 performed viewed attendance
+admin performed backup created
+admin performed login cleanup
